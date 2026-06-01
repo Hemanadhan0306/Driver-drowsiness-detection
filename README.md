@@ -147,14 +147,7 @@ Where `p1–p6` are the six eye landmark coordinates from MediaPipe Face Mesh.
 
 ---
 
-## 👥 Team
 
-Built at **Puducherry Technological University**
-
-- [Sharan G](https://www.linkedin.com/in/sharan-g-0604b6279/)
-- [HemaNadhan V](https://www.linkedin.com/in/hemanadhan-v-608843320/)
-
----
 
 ## 🌐 Use Cases
 
